@@ -39,3 +39,5 @@ server/dist/
 
 # Local files
 .DS_Store
+server/server-backup.js
+public/videos/

@@ -270,3 +270,126 @@
 .admin-shipping-form .admin-form-row{margin-top:10px}
 .admin-order-modal .admin-modal-actions{position:sticky;bottom:-28px;background:#fdfbf7;padding:14px 0 0}
 @media(max-width:700px){.admin-order-modal{padding:17px}.admin-order-grid{grid-template-columns:1fr}.admin-status-editor{grid-template-columns:1fr}.admin-progress-step{font-size:8px}.admin-progress-step i{width:22px;height:22px}}
+
+/* Admin login screen */
+.admin-login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  background: #f5f1eb;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.admin-login-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 48px 42px;
+  background: #fffdf9;
+  border: 1px solid #e9e1d7;
+  border-radius: 4px;
+  box-shadow: 0 18px 60px rgba(67, 49, 35, 0.07);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.admin-login-brand {
+  color: #4c382d;
+  text-decoration: none;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px;
+  letter-spacing: 5px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.admin-login-card > .admin-overline {
+  text-align: center;
+  color: #9a806d;
+  letter-spacing: 2px;
+  font-size: 10px;
+}
+
+.admin-login-card h1 {
+  margin: 0;
+  text-align: center;
+  color: #49382e;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 38px;
+  font-weight: 500;
+}
+
+.admin-login-description {
+  margin: -8px 0 12px;
+  color: #8a7c71;
+  font-size: 13px;
+  text-align: center;
+}
+
+.admin-login-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #5d4b40;
+  font-size: 12px;
+}
+
+.admin-login-card input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #e4dace;
+  border-radius: 2px;
+  outline: none;
+  background: #fff;
+  color: #49382e;
+  font: inherit;
+}
+
+.admin-login-card input:focus {
+  border-color: #9b806b;
+}
+
+.admin-login-button {
+  width: 100%;
+  min-height: 46px;
+  margin-top: 8px;
+}
+
+.admin-login-back {
+  color: #806b5b;
+  text-decoration: none;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 5px;
+}
+
+.admin-login-footer {
+  color: #b0a397;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-align: center;
+  margin-top: 12px;
+}
+
+.admin-logout {
+  display: block;
+  width: 100%;
+  margin-top: 14px;
+  padding: 10px 0;
+  border: 1px solid rgba(255,255,255,.2);
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+}
+
+@media (max-width: 520px) {
+  .admin-login-card {
+    padding: 36px 24px;
+  }
+}

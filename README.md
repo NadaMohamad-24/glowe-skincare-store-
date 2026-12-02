@@ -1,16 +1,153 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# GLOWÉ — Full-Stack E-Commerce Store
 
-Currently, two official plugins are available:
+A modern skincare e-commerce demo built to demonstrate full-stack web development skills, from responsive frontend design to backend APIs, database integration, and secure admin management.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Overview
 
-## React Compiler
+GLOWÉ is a skincare online store concept featuring a product catalogue, shopping cart, demo checkout experience, order tracking, and a protected admin dashboard.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This project was developed as a portfolio project to demonstrate practical full-stack development skills.
 
-## Expanding the Oxlint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Customer Storefront
+- Responsive skincare storefront.
+- Dynamic product catalogue.
+- Shopping cart management.
+- Checkout form and demo payment options.
+- Order confirmation.
+- Order tracking using order number and customer email.
+
+### Admin Dashboard
+- Admin authentication using JWT.
+- Protected admin API endpoints.
+- Product management (Create, Read, Update, Delete).
+- Order management and status updates.
+- Shipping and tracking information management.
+- Payment status management for demo orders.
+- Order history and dashboard statistics.
+
+## Tech Stack
+
+**Frontend**
+- React
+- JavaScript
+- Vite
+- CSS
+
+**Backend**
+- Node.js
+- Express.js
+- REST API
+
+**Database**
+- MongoDB Atlas
+- Mongoose
+
+**Authentication & Security**
+- JSON Web Tokens (JWT)
+- bcryptjs
+- Protected admin routes
+- Environment variables for sensitive configuration
+
+## Project Structure
+
+```text
+glow-beauty/
+│
+├── src/
+│   ├── App.jsx
+│   ├── Admin.jsx
+│   ├── TrackOrder.jsx
+│   ├── Admin.css
+│   └── ...
+│
+├── server/
+│   ├── models/
+│   │   ├── Order.js
+│   │   └── Product.js
+│   ├── server.js
+│   └── package.json
+│
+├── package.json
+├── README.md
+└── .gitignore
+```
+
+## Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/NadaMohamad-24/glowe-skincare-store-.git
+cd glowe-skincare-store-
+```
+
+### 2. Install frontend dependencies
+
+```bash
+npm install
+```
+
+### 3. Install backend dependencies
+
+```bash
+cd server
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env` file inside the `server` folder.
+
+Add the following variables:
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+CLIENT_ORIGIN=http://localhost:5173
+
+ADMIN_EMAIL=your_admin_email
+ADMIN_PASSWORD_HASH=your_bcrypt_password_hash
+JWT_SECRET=your_random_secret
+```
+
+Never commit your `.env` file or share your secret values.
+
+### 5. Run the backend
+
+From the `server` folder:
+
+```bash
+npm run dev
+```
+
+### 6. Run the frontend
+
+Open another terminal in the project root:
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite.
+
+## Demo Notes
+
+GLOWÉ is a portfolio demonstration project.
+
+- Checkout uses demo payment options.
+- No real payment is collected or processed.
+- Product and order data are stored in MongoDB.
+- Admin access requires configured credentials.
+
+## Author
+
+**Nada Mohammad**
+
+Computer Science Engineering Student
+
+Interested in Full-Stack Development, Software Engineering, and building practical web applications.
+
+GitHub: [NadaMohamad-24](https://github.com/NadaMohamad-24)
