@@ -1,7 +1,12 @@
-
-# GLOWÉ — Full-Stack E-Commerce Store
+# GLOWÉ — Full-Stack Skincare E-Commerce Store
 
 A modern skincare e-commerce demo built to demonstrate full-stack web development skills, from responsive frontend design to backend APIs, database integration, and secure admin management.
+
+## Live Demo
+
+- **Live Website:** https://glow-skincare-store.vercel.app/
+- **Admin Dashboard:** https://glow-skincare-store.vercel.app/admin
+- **GitHub Repository:** https://github.com/NadaMohamad-24/glow-skincare-store
 
 ## Project Overview
 
@@ -18,6 +23,7 @@ This project was developed as a portfolio project to demonstrate practical full-
 - Checkout form and demo payment options.
 - Order confirmation.
 - Order tracking using order number and customer email.
+- Dedicated product browsing experience.
 
 ### Admin Dashboard
 - Admin authentication using JWT.
@@ -51,11 +57,16 @@ This project was developed as a portfolio project to demonstrate practical full-
 - Protected admin routes
 - Environment variables for sensitive configuration
 
+**Deployment**
+- Vercel — Frontend
+- Render — Backend
+
 ## Project Structure
 
 ```text
 glow-beauty/
 │
+├── public/
 ├── src/
 │   ├── App.jsx
 │   ├── Admin.jsx
@@ -80,8 +91,8 @@ glow-beauty/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/NadaMohamad-24/glowe-skincare-store-.git
-cd glowe-skincare-store-
+git clone https://github.com/NadaMohamad-24/glowe-skincare-store.git
+cd glowe-skincare-store
 ```
 
 ### 2. Install frontend dependencies
@@ -101,7 +112,7 @@ npm install
 
 Create a `.env` file inside the `server` folder.
 
-Add the following variables:
+Add the required variables:
 
 ```env
 PORT=5000
@@ -141,6 +152,7 @@ GLOWÉ is a portfolio demonstration project.
 - No real payment is collected or processed.
 - Product and order data are stored in MongoDB.
 - Admin access requires configured credentials.
+- The admin dashboard is protected and intended for authorized access.
 
 ## Author
 
@@ -150,4 +162,5 @@ Computer Science Engineering Student
 
 Interested in Full-Stack Development, Software Engineering, and building practical web applications.
 
-GitHub: [NadaMohamad-24](https://github.com/NadaMohamad-24)
+- **GitHub:** https://github.com/NadaMohamad-24
+- **Portfolio:** https://nada-portfolio-brown.vercel.app/
