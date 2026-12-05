@@ -1151,3 +1151,40 @@ footer small {
 .payment-symbol{font-size:9px}
 .order-success{padding:20px 5px}
 }
+.footer-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin: 18px 0;
+  font-size: 13px;
+}
+
+.footer-links a {
+  color: #8b735f;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #302820;
+  text-decoration: underline;
+}
+.footer-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin: 20px 0;
+  font-size: 13px;
+}
+
+.footer-links a {
+  color: #c9ad98;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
