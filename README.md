@@ -91,7 +91,7 @@ glow-beauty/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/NadaMohamad-24/glowe-skincare-store.git
+git clone https://github.com/NadaMohamad-24/glowe-skincare-store-.git
 cd glowe-skincare-store
 ```
 
