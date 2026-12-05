@@ -1,0 +1,88 @@
+.privacy-page {
+  min-height: 100vh;
+  background: #faf7f1;
+  color: #302820;
+}
+
+.privacy-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 7%;
+  border-bottom: 1px solid #e6ded3;
+}
+
+.privacy-logo {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  letter-spacing: 4px;
+  color: #302820;
+  text-decoration: none;
+}
+
+.privacy-nav a:last-child {
+  color: #806650;
+  text-decoration: none;
+}
+
+.privacy-content {
+  max-width: 850px;
+  margin: 80px auto;
+  padding: 0 28px;
+  line-height: 1.8;
+}
+
+.privacy-eyebrow {
+  color: #a4876f;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.privacy-content h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 7vw, 64px);
+  font-weight: 400;
+  margin: 12px 0;
+}
+
+.privacy-updated {
+  color: #918477;
+  font-size: 13px;
+  margin-bottom: 35px;
+}
+
+.privacy-content h2 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 400;
+  margin-top: 35px;
+}
+
+.privacy-content p {
+  color: #766c62;
+}
+
+.privacy-note {
+  margin-top: 40px;
+  padding: 20px;
+  background: #f0e9df;
+  border-left: 3px solid #a4876f;
+}
+
+.privacy-footer {
+  text-align: center;
+  background: #29221d;
+  color: #fff;
+  padding: 35px;
+  letter-spacing: 3px;
+}
+
+.privacy-footer strong {
+  font-family: Georgia, serif;
+  font-size: 25px;
+}
+
+.privacy-footer p {
+  font-size: 12px;
+  letter-spacing: 1px;
+}

@@ -4,6 +4,7 @@ import './index.css'
 import App from './App.jsx'
 import Admin from './Admin.jsx'
 import TrackOrder from './TrackOrder.jsx'
+import PrivacyPolicy from './PrivacyPolicy.jsx'
 
 const path = window.location.pathname
 
@@ -13,6 +14,8 @@ createRoot(document.getElementById('root')).render(
       <Admin />
     ) : path === '/track-order' ? (
       <TrackOrder />
+    ) : path === '/privacy-policy' ? (
+      <PrivacyPolicy />
     ) : (
       <App />
     )}
