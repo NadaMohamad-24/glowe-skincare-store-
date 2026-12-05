@@ -6,7 +6,7 @@ A modern skincare e-commerce demo built to demonstrate full-stack web developmen
 
 - **Live Website:** https://glowe-skincare-store.vercel.app/
 - **Admin Dashboard:** https://glowe-skincare-store.vercel.app/admin
-- **GitHub Repository:** https://github.com/NadaMohamad-24/glow-skincare-store
+- **GitHub Repository:** https://github.com/NadaMohamad-24/glowe-skincare-store-
 
 ## Project Overview
 
@@ -64,7 +64,7 @@ This project was developed as a portfolio project to demonstrate practical full-
 ## Project Structure
 
 ```text
-glow-beauty/
+glowe-skincare-store-/
 │
 ├── public/
 ├── src/
@@ -81,6 +81,7 @@ glow-beauty/
 │   ├── server.js
 │   └── package.json
 │
+├── screenshots/
 ├── package.json
 ├── README.md
 └── .gitignore
@@ -92,7 +93,7 @@ glow-beauty/
 
 ```bash
 git clone https://github.com/NadaMohamad-24/glowe-skincare-store-.git
-cd glowe-skincare-store
+cd glowe-skincare-store-
 ```
 
 ### 2. Install frontend dependencies
@@ -154,6 +155,20 @@ GLOWÉ is a portfolio demonstration project.
 - Admin access requires configured credentials.
 - The admin dashboard is protected and intended for authorized access.
 
+## Screenshots
+
+### Storefront
+
+![GLOWÉ Storefront](screenshots/storefront.png)
+
+### Admin Dashboard
+
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### Order Tracking
+
+![Order Tracking](screenshots/order-tracking.png)
+
 ## Author
 
 **Nada Mohammad**
@@ -164,14 +179,3 @@ Interested in Full-Stack Development, Software Engineering, and building practic
 
 - **GitHub:** https://github.com/NadaMohamad-24
 - **Portfolio:** https://nada-portfolio-brown.vercel.app/
-
-## Screenshots
-
-### Storefront
-![GLOWÉ Storefront](screenshots/storefront.png)
-
-### Admin Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.png)
-
-### Order Tracking
-![Order Tracking](screenshots/order-tracking.png)
