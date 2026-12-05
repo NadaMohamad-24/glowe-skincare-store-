@@ -4,8 +4,8 @@ A modern skincare e-commerce demo built to demonstrate full-stack web developmen
 
 ## Live Demo
 
-- **Live Website:** https://glow-skincare-store.vercel.app/
-- **Admin Dashboard:** https://glow-skincare-store.vercel.app/admin
+- **Live Website:** https://glowe-skincare-store.vercel.app/
+- **Admin Dashboard:** https://glowe-skincare-store.vercel.app/admin
 - **GitHub Repository:** https://github.com/NadaMohamad-24/glow-skincare-store
 
 ## Project Overview
@@ -164,3 +164,14 @@ Interested in Full-Stack Development, Software Engineering, and building practic
 
 - **GitHub:** https://github.com/NadaMohamad-24
 - **Portfolio:** https://nada-portfolio-brown.vercel.app/
+
+## Screenshots
+
+### Storefront
+![GLOWÉ Storefront](screenshots/storefront.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### Order Tracking
+![Order Tracking](screenshots/order-tracking.png)
