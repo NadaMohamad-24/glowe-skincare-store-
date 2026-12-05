@@ -264,10 +264,17 @@ function App() {
       </section>
 
       <footer id="contact">
-        <span>GLOWÉ</span>
-        <p>Beauty, thoughtfully.</p>
-        <small>Demo store · Product names and prices are fictional.</small>
-      </footer>
+  <span>GLOWÉ</span>
+  <p>Beauty, thoughtfully.</p>
+
+  <div className="footer-links">
+    <a href="/privacy-policy">Privacy Policy</a>
+    <span>·</span>
+    <a href="/track-order">Track Order</a>
+  </div>
+
+  <small>Demo store · Product names and prices are fictional.</small>
+</footer>
 
       {notice && (
         <div className="bag-notice">
