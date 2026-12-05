@@ -2,8 +2,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import './Admin.css'
 
-const API = 'http://localhost:5000/api'
-
+const API = import.meta.env.VITE_API_URL || 'https://glowe-backend.onrender.com/api'
 const emptyProduct = {
   name: '', description: '', details: '', price: '',
   image: '', size: '', category: 'Serum', active: true,
